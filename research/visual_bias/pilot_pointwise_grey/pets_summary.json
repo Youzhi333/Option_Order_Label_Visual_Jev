@@ -1,0 +1,244 @@
+{
+ "dataset": "pets",
+ "n": 1000,
+ "limit": 1000,
+ "seed": 0,
+ "models": {
+  "Qwen/Qwen3-VL-2B-Instruct": {
+   "metrics": {
+    "pw_grey_a0": {
+     "acc": 0.818,
+     "macro_f1": 0.8009529993962653,
+     "ece": 0.10384035863543166,
+     "cov@5%": 0.456,
+     "mean_confidence": 0.9217625809555776,
+     "mean_answer_mass": 1.0,
+     "seconds": 424.066
+    },
+    "pw_grey_a0.25": {
+     "acc": 0.825,
+     "macro_f1": 0.8081897852492721,
+     "ece": 0.10105758941048491,
+     "cov@5%": 0.472,
+     "mean_confidence": 0.9239742385088241,
+     "mean_answer_mass": 1.0,
+     "seconds": 424.076
+    },
+    "pw_grey_a0.5": {
+     "acc": 0.831,
+     "macro_f1": 0.811546121588088,
+     "ece": 0.09597275065622696,
+     "cov@5%": 0.503,
+     "mean_confidence": 0.9261066913746717,
+     "mean_answer_mass": 1.0,
+     "seconds": 424.086
+    },
+    "pw_grey_a0.75": {
+     "acc": 0.835,
+     "macro_f1": 0.8118966632951857,
+     "ece": 0.09461813541298239,
+     "cov@5%": 0.53,
+     "mean_confidence": 0.9291465673946796,
+     "mean_answer_mass": 1.0,
+     "seconds": 424.096
+    },
+    "pw_grey_a1": {
+     "acc": 0.835,
+     "macro_f1": 0.8118919633925346,
+     "ece": 0.09781676986047902,
+     "cov@5%": 0.562,
+     "mean_confidence": 0.9304684389696226,
+     "mean_answer_mass": 1.0,
+     "seconds": 424.106
+    },
+    "grey_only": {
+     "acc": 0.036,
+     "macro_f1": 0.00457868638671379,
+     "ece": 0.1671874416464471,
+     "cov@5%": 0.0,
+     "mean_confidence": 0.2031874416464471,
+     "mean_answer_mass": 1.0,
+     "seconds": 424.113
+    }
+   },
+   "out": "research/visual_bias/pilot_pointwise_grey/pets_Qwen3-VL-2B-Instruct.json"
+  },
+  "Qwen/Qwen3-VL-4B-Instruct": {
+   "metrics": {
+    "pw_grey_a0": {
+     "acc": 0.9,
+     "macro_f1": 0.8950972379304576,
+     "ece": 0.0735498751756177,
+     "cov@5%": 0.856,
+     "mean_confidence": 0.9735498751756178,
+     "mean_answer_mass": 1.0,
+     "seconds": 912.956
+    },
+    "pw_grey_a0.25": {
+     "acc": 0.905,
+     "macro_f1": 0.9004109189719931,
+     "ece": 0.07080780422227001,
+     "cov@5%": 0.864,
+     "mean_confidence": 0.9752764483000742,
+     "mean_answer_mass": 1.0,
+     "seconds": 912.967
+    },
+    "pw_grey_a0.5": {
+     "acc": 0.905,
+     "macro_f1": 0.9004109189719931,
+     "ece": 0.07085097432827198,
+     "cov@5%": 0.868,
+     "mean_confidence": 0.975850974328272,
+     "mean_answer_mass": 1.0,
+     "seconds": 912.976
+    },
+    "pw_grey_a0.75": {
+     "acc": 0.907,
+     "macro_f1": 0.9028656152217803,
+     "ece": 0.06893027015153523,
+     "cov@5%": 0.887,
+     "mean_confidence": 0.9759302701515353,
+     "mean_answer_mass": 1.0,
+     "seconds": 912.986
+    },
+    "pw_grey_a1": {
+     "acc": 0.91,
+     "macro_f1": 0.9068285432677362,
+     "ece": 0.06576301339073289,
+     "cov@5%": 0.88,
+     "mean_confidence": 0.9757279362537709,
+     "mean_answer_mass": 1.0,
+     "seconds": 912.996
+    },
+    "grey_only": {
+     "acc": 0.034,
+     "macro_f1": 0.002529385508108912,
+     "ece": 0.2708975256283531,
+     "cov@5%": 0.0,
+     "mean_confidence": 0.30489752562835315,
+     "mean_answer_mass": 1.0,
+     "seconds": 913.003
+    }
+   },
+   "out": "research/visual_bias/pilot_pointwise_grey/pets_Qwen3-VL-4B-Instruct.json"
+  },
+  "Qwen/Qwen3-VL-8B-Instruct": {
+   "metrics": {
+    "pw_grey_a0": {
+     "acc": 0.899,
+     "macro_f1": 0.8911845564056748,
+     "ece": 0.06984267308434815,
+     "cov@5%": 0.886,
+     "mean_confidence": 0.9688426730843481,
+     "mean_answer_mass": 1.0,
+     "seconds": 1358.841
+    },
+    "pw_grey_a0.25": {
+     "acc": 0.901,
+     "macro_f1": 0.8945814283252348,
+     "ece": 0.06806249325569848,
+     "cov@5%": 0.889,
+     "mean_confidence": 0.9690624932556985,
+     "mean_answer_mass": 1.0,
+     "seconds": 1358.851
+    },
+    "pw_grey_a0.5": {
+     "acc": 0.9,
+     "macro_f1": 0.893612021402375,
+     "ece": 0.06902878733737544,
+     "cov@5%": 0.891,
+     "mean_confidence": 0.9690287873373754,
+     "mean_answer_mass": 1.0,
+     "seconds": 1358.861
+    },
+    "pw_grey_a0.75": {
+     "acc": 0.9,
+     "macro_f1": 0.8937911926901887,
+     "ece": 0.06841436602971601,
+     "cov@5%": 0.902,
+     "mean_confidence": 0.9684027969653064,
+     "mean_answer_mass": 1.0,
+     "seconds": 1358.87
+    },
+    "pw_grey_a1": {
+     "acc": 0.901,
+     "macro_f1": 0.8967784338237323,
+     "ece": 0.06680837301792927,
+     "cov@5%": 0.911,
+     "mean_confidence": 0.9678083730179292,
+     "mean_answer_mass": 1.0,
+     "seconds": 1358.88
+    },
+    "grey_only": {
+     "acc": 0.043,
+     "macro_f1": 0.011974553728344548,
+     "ece": 0.08862139106905341,
+     "cov@5%": 0.0,
+     "mean_confidence": 0.1316213910690534,
+     "mean_answer_mass": 1.0,
+     "seconds": 1358.887
+    }
+   },
+   "out": "research/visual_bias/pilot_pointwise_grey/pets_Qwen3-VL-8B-Instruct.json"
+  },
+  "Qwen/Qwen2.5-VL-7B-Instruct": {
+   "metrics": {
+    "pw_grey_a0": {
+     "acc": 0.925,
+     "macro_f1": 0.9231010733355028,
+     "ece": 0.04859393060597053,
+     "cov@5%": 0.955,
+     "mean_confidence": 0.88103312115692,
+     "mean_answer_mass": 1.0,
+     "seconds": 1620.317
+    },
+    "pw_grey_a0.25": {
+     "acc": 0.924,
+     "macro_f1": 0.9222343223137516,
+     "ece": 0.04438998513571876,
+     "cov@5%": 0.955,
+     "mean_confidence": 0.88193657134135,
+     "mean_answer_mass": 1.0,
+     "seconds": 1620.327
+    },
+    "pw_grey_a0.5": {
+     "acc": 0.925,
+     "macro_f1": 0.9241526697612166,
+     "ece": 0.04786366397878875,
+     "cov@5%": 0.951,
+     "mean_confidence": 0.8824149954431089,
+     "mean_answer_mass": 1.0,
+     "seconds": 1620.337
+    },
+    "pw_grey_a0.75": {
+     "acc": 0.926,
+     "macro_f1": 0.9256168436129937,
+     "ece": 0.04652192029504932,
+     "cov@5%": 0.953,
+     "mean_confidence": 0.8824634341786518,
+     "mean_answer_mass": 1.0,
+     "seconds": 1620.347
+    },
+    "pw_grey_a1": {
+     "acc": 0.924,
+     "macro_f1": 0.9241170016820719,
+     "ece": 0.04672497296533025,
+     "cov@5%": 0.947,
+     "mean_confidence": 0.8821041744401775,
+     "mean_answer_mass": 1.0,
+     "seconds": 1620.356
+    },
+    "grey_only": {
+     "acc": 0.035,
+     "macro_f1": 0.002611355666641797,
+     "ece": 0.04935088200527232,
+     "cov@5%": 0.0,
+     "mean_confidence": 0.08435088200527233,
+     "mean_answer_mass": 1.0,
+     "seconds": 1620.363
+    }
+   },
+   "out": "research/visual_bias/pilot_pointwise_grey/pets_Qwen2_5-VL-7B-Instruct.json"
+  }
+ }
+}

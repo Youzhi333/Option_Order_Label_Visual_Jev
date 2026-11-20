@@ -1,0 +1,116 @@
+{
+ "dataset": "eurosat",
+ "n": 1000,
+ "k_counts": {
+  "10": 1000
+ },
+ "modal_k": 10,
+ "limit": 1000,
+ "seed": 0,
+ "note": "1000-item subset of the Idefics3 2700-item full run; ids from load_items(limit=1000, seed=0)",
+ "models": {
+  "HuggingFaceM4/Idefics3-8B-Llama3": {
+   "metrics": {
+    "raw": {
+     "acc": 0.356,
+     "macro_f1": 0.26475001204992965,
+     "ece": 0.29115684721009166,
+     "cov@5%": 0.0014814814814814814,
+     "mean_confidence": 0.638564254617499,
+     "mean_answer_mass": 1.2736185555876518e-11,
+     "seconds": 1351.8371245861053,
+     "tv_mean": 0.3126372388230025,
+     "kl_mean": 0.5432873235637967,
+     "margin_change_mean": -0.44675998193246347,
+     "abs_margin_change_mean": 1.2034121795936867,
+     "p_correct_change_mean": 0.013271832049083205
+    },
+    "L0": {
+     "acc": 0.397,
+     "macro_f1": 0.2891464432614673,
+     "ece": 0.24545057332403244,
+     "cov@5%": 0.007407407407407408,
+     "mean_confidence": 0.6235987214721805,
+     "mean_answer_mass": 1.5097144530178558e-11,
+     "seconds": 13480.28358745575,
+     "tv_mean": 0.12167444927978169,
+     "kl_mean": 0.06478337769420343,
+     "margin_change_mean": -0.09874596737049246,
+     "abs_margin_change_mean": 0.5293142726333052,
+     "p_correct_change_mean": 0.013912133986629771
+    },
+    "raw_reversed": {
+     "acc": 0.317,
+     "macro_f1": 0.21741885956457857,
+     "ece": 0.4380927834880927,
+     "cov@5%": 0.00037037037037037035,
+     "mean_confidence": 0.7482347742735378,
+     "mean_answer_mass": 1.544616136494348e-11,
+     "seconds": 1349.4681494235992,
+     "flip_vs_original": 0.292
+    },
+    "L0_reversed": {
+     "acc": 0.348,
+     "macro_f1": 0.24400561631130788,
+     "ece": 0.32827950528898625,
+     "cov@5%": 0.008518518518518519,
+     "mean_confidence": 0.6619832089926899,
+     "mean_answer_mass": 1.3895350765603563e-11,
+     "seconds": 13474.927904367447,
+     "flip_vs_original": 0.136
+    }
+   },
+   "bootstrap": {
+    "raw_acc": {
+     "mean": 0.356,
+     "ci95": [
+      0.327,
+      0.387
+     ]
+    },
+    "L0_acc": {
+     "mean": 0.397,
+     "ci95": [
+      0.366,
+      0.429
+     ]
+    },
+    "acc_delta": {
+     "mean": 0.041,
+     "ci95": [
+      0.019,
+      0.063
+     ]
+    },
+    "raw_flip": {
+     "mean": 0.292,
+     "ci95": [
+      0.263975,
+      0.32
+     ]
+    },
+    "L0_flip": {
+     "mean": 0.136,
+     "ci95": [
+      0.115,
+      0.15802499999999986
+     ]
+    }
+   },
+   "env": {
+    "date": "2026-11-09T01:57:30",
+    "python": "3.12.4",
+    "anyjev": "0.3.0",
+    "torch": "2.14.1+cu126",
+    "transformers": "5.20.2",
+    "gpu": "NVIDIA GeForce RTX 4090 D",
+    "dtype": "bfloat16",
+    "batch_size": 1,
+    "max_pixels": 200704,
+    "sort_options": false,
+    "canonical_order": false,
+    "driver": "595.99.02"
+   }
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "aokvqa": {
+  "n": 1145,
+  "active_L0": 0
+ },
+ "aokvqa-k16": {
+  "n": 300,
+  "active_L0": 0
+ },
+ "aokvqa-k8": {
+  "n": 300,
+  "active_L0": 0
+ },
+ "cvbench": {
+  "n": 2638,
+  "active_L0": 44
+ },
+ "eurosat": {
+  "n": 1000,
+  "active_L0": 993
+ },
+ "mmmu": {
+  "n": 845,
+  "active_L0": 0
+ },
+ "pets": {
+  "n": 1000,
+  "active_L0": 993
+ },
+ "scienceqa": {
+  "n": 2017,
+  "active_L0": 65
+ }
+}

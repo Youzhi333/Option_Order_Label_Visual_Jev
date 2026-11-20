@@ -1,0 +1,58 @@
+{
+ "pets": {
+  "true_entropy": 4.6914083133269795,
+  "classes": 26,
+  "2B": {
+   "raw_entropy": 4.472335555846434,
+   "raw_tv_vs_true": 0.185,
+   "pointwise_entropy": 4.50708477589694,
+   "pointwise_tv_vs_true": 0.152
+  },
+  "4B": {
+   "raw_entropy": 4.645565877262192,
+   "raw_tv_vs_true": 0.08399999999999999,
+   "pointwise_entropy": 4.660161052924867,
+   "pointwise_tv_vs_true": 0.06899999999999999
+  },
+  "8B": {
+   "raw_entropy": 4.634455441289578,
+   "raw_tv_vs_true": 0.07499999999999998,
+   "pointwise_entropy": 4.639729013130232,
+   "pointwise_tv_vs_true": 0.07699999999999999
+  },
+  "7B": {
+   "raw_entropy": 4.662174399816563,
+   "raw_tv_vs_true": 0.052000000000000005,
+   "pointwise_entropy": 4.668705497392422,
+   "pointwise_tv_vs_true": 0.067
+  }
+ },
+ "eurosat": {
+  "true_entropy": 3.3038449851271046,
+  "classes": 10,
+  "2B": {
+   "raw_entropy": 2.831038788287581,
+   "raw_tv_vs_true": 0.31400000000000006,
+   "pointwise_entropy": 2.7137499391861652,
+   "pointwise_tv_vs_true": 0.372
+  },
+  "4B": {
+   "raw_entropy": 2.957858763977332,
+   "raw_tv_vs_true": 0.235,
+   "pointwise_entropy": 3.149866975058999,
+   "pointwise_tv_vs_true": 0.15399999999999997
+  },
+  "8B": {
+   "raw_entropy": 3.0246960344598635,
+   "raw_tv_vs_true": 0.16999999999999996,
+   "pointwise_entropy": 2.992569291838729,
+   "pointwise_tv_vs_true": 0.25999999999999995
+  },
+  "7B": {
+   "raw_entropy": 2.514118230463486,
+   "raw_tv_vs_true": 0.38400000000000006,
+   "pointwise_entropy": 2.7239094088760605,
+   "pointwise_tv_vs_true": 0.31500000000000006
+  }
+ }
+}

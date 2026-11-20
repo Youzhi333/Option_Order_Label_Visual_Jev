@@ -1,0 +1,42 @@
+{
+ "scienceqa": {
+  "items": 8068,
+  "flips": 11,
+  "exact_ties": 11
+ },
+ "cvbench": {
+  "items": 10552,
+  "flips": 24,
+  "exact_ties": 24
+ },
+ "aokvqa-k8": {
+  "items": 1200,
+  "flips": 0,
+  "exact_ties": 0
+ },
+ "aokvqa-k16": {
+  "items": 1200,
+  "flips": 0,
+  "exact_ties": 0
+ },
+ "eurosat": {
+  "items": 4000,
+  "flips": 1,
+  "exact_ties": 1
+ },
+ "pets": {
+  "items": 4000,
+  "flips": 0,
+  "exact_ties": 0
+ },
+ "mmmu": {
+  "items": 3380,
+  "flips": 9,
+  "exact_ties": 9
+ },
+ "total": {
+  "items": 32400,
+  "flips": 45,
+  "exact_ties": 45
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "n_cells": 28,
+ "groups": 7,
+ "model": "random intercept for dataset; fixed effects for model",
+ "terms": {
+  "delta_acc_pp": {
+   "mean": 0.720639614468705,
+   "ci95": [
+    -0.3887518679967549,
+    1.8300310969341647
+   ],
+   "p": 0.20296292462888899,
+   "dataset_var": 0.48694061892375645,
+   "model_effects": {
+    "C(model)[T.Qwen3-VL-2B-Instruct]": 0.9152305801424381,
+    "C(model)[T.Qwen3-VL-4B-Instruct]": -0.11616692632613658,
+    "C(model)[T.Qwen3-VL-8B-Instruct]": 0.3961422085878955
+   }
+  },
+  "delta_flip_pp": {
+   "mean": 6.829602151199147,
+   "ci95": [
+    1.9249205563086011,
+    11.734283746089693
+   ],
+   "p": 0.006349143524155901,
+   "dataset_var": 25.970738219962858,
+   "model_effects": {
+    "C(model)[T.Qwen3-VL-2B-Instruct]": 4.769553345296897,
+    "C(model)[T.Qwen3-VL-4B-Instruct]": 2.5252637593415446,
+    "C(model)[T.Qwen3-VL-8B-Instruct]": 1.2235848973252381
+   }
+  },
+  "delta_tv_pp": {
+   "mean": 6.431093100312401,
+   "ci95": [
+    1.931746975781719,
+    10.930439224843083
+   ],
+   "p": 0.005087290519755279,
+   "dataset_var": 24.390191699705735,
+   "model_effects": {
+    "C(model)[T.Qwen3-VL-2B-Instruct]": 4.898544251902349,
+    "C(model)[T.Qwen3-VL-4B-Instruct]": 2.5622788527585585,
+    "C(model)[T.Qwen3-VL-8B-Instruct]": 1.4398714554961862
+   }
+  }
+ }
+}

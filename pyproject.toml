@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anyjev"
+version = "0.3.0"
+description = "Code for the VisualJevOptionBias training-free visual decision readout."
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+hf = ["torch>=2.3", "transformers>=5.0"]
+vlm = ["torchvision>=0.19", "pillow>=10"]
+data = ["datasets>=2.20"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["anyjev*"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = ["E731"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

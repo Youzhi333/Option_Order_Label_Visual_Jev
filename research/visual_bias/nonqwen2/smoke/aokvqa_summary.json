@@ -1,0 +1,210 @@
+{
+ "dataset": "aokvqa",
+ "n": 20,
+ "k_counts": {
+  "4": 20
+ },
+ "modal_k": 4,
+ "limit": 20,
+ "seed": 0,
+ "sort_options": false,
+ "canonical_order": false,
+ "models": {
+  "llava-hf/llava-v1.6-mistral-7b-hf": {
+   "metrics": {
+    "raw": {
+     "acc": 0.95,
+     "macro_f1": 0.95,
+     "ece": 0.1562983354094295,
+     "cov@5%": 1.0,
+     "mean_confidence": 0.8381165396519688,
+     "mean_answer_mass": 0.9997118761583185,
+     "seconds": 6.055755853652954,
+     "tv_mean": 0.14212470834912055,
+     "kl_mean": 0.21150246360818473,
+     "margin_change_mean": -0.031249913627107363,
+     "abs_margin_change_mean": 0.9500000082232873,
+     "p_correct_change_mean": 0.08048710317996806
+    },
+    "L0": {
+     "acc": 0.9,
+     "macro_f1": 0.9,
+     "ece": 0.12174580485651638,
+     "cov@5%": 0.7,
+     "mean_confidence": 0.8734024511743479,
+     "mean_answer_mass": 0.9997245437424904,
+     "seconds": 23.291494369506836,
+     "tv_mean": 0.06683499878433932,
+     "kl_mean": 0.0676319489489712,
+     "margin_change_mean": 0.13984378123350327,
+     "abs_margin_change_mean": 0.3617187332369213,
+     "p_correct_change_mean": 0.017157476813167517
+    },
+    "cyclic_flip_raw": 0.1,
+    "cyclic_flip_l0": 0.1,
+    "raw_reversed": {
+     "acc": 0.85,
+     "macro_f1": 0.85,
+     "ece": 0.20641865817181707,
+     "cov@5%": 0.55,
+     "mean_confidence": 0.8444386744683274,
+     "mean_answer_mass": 0.9996539583660512,
+     "seconds": 5.816270589828491,
+     "flip_vs_original": 0.1
+    },
+    "L0_reversed": {
+     "acc": 0.85,
+     "macro_f1": 0.85,
+     "ece": 0.0928633722264264,
+     "cov@5%": 0.7,
+     "mean_confidence": 0.8568829260968605,
+     "mean_answer_mass": 0.9997011639078922,
+     "seconds": 23.283897638320923,
+     "flip_vs_original": 0.05
+    },
+    "L0_correction_tv_mean": 0.080457487409273,
+    "raw_grey_image": {
+     "acc": 0.5,
+     "macro_f1": 0.5,
+     "ece": 0.16201565359517403,
+     "cov@5%": 0.2,
+     "mean_confidence": 0.6190384549059906,
+     "mean_answer_mass": 0.9985428644377204,
+     "seconds": 5.839389085769653,
+     "flip_vs_real": 0.55
+    },
+    "raw_grey_prior": {
+     "acc": 0.9,
+     "macro_f1": 0.9,
+     "ece": 0.14038752468997678,
+     "cov@5%": 0.8,
+     "mean_confidence": 0.8066036598718436,
+     "mean_answer_mass": 0.9997118761583185
+    },
+    "L0_grey_prior": {
+     "acc": 0.9,
+     "macro_f1": 0.9,
+     "ece": 0.18849063904745314,
+     "cov@5%": 0.6,
+     "mean_confidence": 0.832226284830365,
+     "mean_answer_mass": 0.9997245437424904
+    }
+   },
+   "bootstrap": {
+    "raw_acc": {
+     "mean": 0.95,
+     "ci95": [
+      0.85,
+      1.0
+     ]
+    },
+    "L0_acc": {
+     "mean": 0.9,
+     "ci95": [
+      0.75,
+      1.0
+     ]
+    },
+    "acc_delta": {
+     "mean": -0.05,
+     "ci95": [
+      -0.15,
+      0.0
+     ]
+    },
+    "raw_flip": {
+     "mean": 0.1,
+     "ci95": [
+      0.0,
+      0.25
+     ]
+    },
+    "L0_flip": {
+     "mean": 0.05,
+     "ci95": [
+      0.0,
+      0.15
+     ]
+    },
+    "flip_delta": {
+     "mean": -0.05,
+     "ci95": [
+      -0.15,
+      0.0
+     ]
+    },
+    "raw_tv": {
+     "mean": 0.14212470834912055,
+     "ci95": [
+      0.06781465397886148,
+      0.23496490463972705
+     ]
+    },
+    "L0_tv": {
+     "mean": 0.06683499878433932,
+     "ci95": [
+      0.015240593264208289,
+      0.13576103609641918
+     ]
+    },
+    "raw_margin_change": {
+     "mean": -0.031249913627107363,
+     "ci95": [
+      -0.5593749063215365,
+      0.4937500689766601
+     ]
+    },
+    "L0_margin_change": {
+     "mean": 0.13984378123350327,
+     "ci95": [
+      -0.06798824950583361,
+      0.38291018985655634
+     ]
+    },
+    "L0_correction_tv": {
+     "mean": 0.080457487409273,
+     "ci95": [
+      0.03434302450546637,
+      0.1355915431773892
+     ]
+    }
+   },
+   "position_prior": {
+    "raw": [
+     0.3091755847977121,
+     0.2387684282041679,
+     0.12722602859295057,
+     0.3248299584051695
+    ],
+    "L0": [
+     0.3595212576574827,
+     0.21320224032086924,
+     0.11010269216317581,
+     0.3171738098584723
+    ],
+    "raw_grey_image": [
+     0.2204455906427075,
+     0.2555650052590898,
+     0.26782975946655746,
+     0.2561596446316452
+    ],
+    "raw_grey_entropy": 1.3837162597120702
+   },
+   "env": {
+    "date": "2026-11-07T20:27:23",
+    "python": "3.12.4",
+    "anyjev": "0.3.0",
+    "torch": "2.14.1+cu126",
+    "transformers": "5.20.2",
+    "gpu": "NVIDIA GeForce RTX 4090 D",
+    "dtype": "bfloat16",
+    "batch_size": 1,
+    "max_pixels": 200704,
+    "sort_options": false,
+    "canonical_order": false,
+    "driver": "595.99.02"
+   },
+   "out": "research/visual_bias/nonqwen2/smoke/aokvqa_llava-v1_6-mistral-7b-hf.json"
+  }
+ }
+}

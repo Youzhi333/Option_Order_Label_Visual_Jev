@@ -1,0 +1,97 @@
+{
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "dataset": "mteb/banking77",
+ "subset": [
+  "Refund_not_showing_up",
+  "activate_my_card",
+  "balance_not_updated_after_bank_transfer",
+  "balance_not_updated_after_cheque_or_cash_deposit",
+  "card_payment_fee_charged",
+  "card_payment_not_recognised",
+  "card_payment_wrong_exchange_rate",
+  "cash_withdrawal_charge",
+  "cash_withdrawal_not_recognised",
+  "declined_cash_withdrawal",
+  "direct_debit_payment_not_recognised",
+  "extra_charge_on_statement",
+  "pending_card_payment",
+  "request_refund",
+  "reverted_card_payment?",
+  "transaction_charged_twice",
+  "transfer_fee_charged",
+  "transfer_not_received_by_recipient",
+  "wrong_amount_of_cash_received",
+  "wrong_exchange_rate_for_cash_withdrawal"
+ ],
+ "n": 300,
+ "limit": 300,
+ "seed": 0,
+ "env": {
+  "date": "2026-11-08T09:39:39",
+  "python": "3.12.4",
+  "anyjev": "0.3.0",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.20.2",
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "dtype": "bfloat16",
+  "batch_size": 4
+ },
+ "metrics": {
+  "raw": {
+   "acc": 0.7566666666666667,
+   "macro_f1": 0.7401419556191889,
+   "ece": 0.21546839992965716,
+   "cov@5%": 0.35333333333333333,
+   "mean_confidence": 0.9718234878049355,
+   "mean_answer_mass": 0.9999986295311412,
+   "seconds": 4.123809337615967,
+   "flip": 0.21666666666666667,
+   "tv": 0.22070827956241715
+  },
+  "L0": {
+   "acc": 0.76,
+   "macro_f1": 0.7446786626125179,
+   "ece": 0.21071775931370088,
+   "cov@5%": 0.42333333333333334,
+   "mean_confidence": 0.9707177593137007,
+   "mean_answer_mass": 0.9999994556132549,
+   "seconds": 47.50064945220947,
+   "flip": 0.11,
+   "tv": 0.10217927272367909
+  }
+ },
+ "bootstrap": {
+  "raw": {
+   "acc": {
+    "mean": 0.7566666666666667,
+    "ci95": [
+     0.7066666666666667,
+     0.8033333333333333
+    ]
+   },
+   "flip": {
+    "mean": 0.21666666666666667,
+    "ci95": [
+     0.17,
+     0.2633333333333333
+    ]
+   }
+  },
+  "L0": {
+   "acc": {
+    "mean": 0.76,
+    "ci95": [
+     0.71,
+     0.8066666666666666
+    ]
+   },
+   "flip": {
+    "mean": 0.11,
+    "ci95": [
+     0.07333333333333333,
+     0.14666666666666667
+    ]
+   }
+  }
+ }
+}

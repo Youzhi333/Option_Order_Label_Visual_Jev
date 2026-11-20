@@ -1,0 +1,87 @@
+{
+ "dataset": "aokvqa",
+ "model": "Qwen/Qwen3-VL-2B-Instruct",
+ "limit": 200,
+ "seed": 0,
+ "variants": [
+  "original",
+  "case",
+  "reverse_words"
+ ],
+ "env": {
+  "date": "2026-11-08T09:21:15",
+  "python": "3.12.4",
+  "anyjev": "0.3.0",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.20.2",
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "dtype": "bfloat16",
+  "batch_size": 4,
+  "max_pixels": 200704
+ },
+ "metrics": {
+  "original": {
+   "n": 200,
+   "raw": {
+    "acc": 0.85,
+    "macro_f1": 0.8376344086021505,
+    "ece": 0.0980334687407208,
+    "cov@5%": 0.765,
+    "mean_confidence": 0.9466804633423501,
+    "mean_answer_mass": 1.0
+   },
+   "L0": {
+    "acc": 0.87,
+    "macro_f1": 0.8591397849462367,
+    "ece": 0.09005384158998109,
+    "cov@5%": 0.755,
+    "mean_confidence": 0.9476593055485796,
+    "mean_answer_mass": 1.0
+   },
+   "correction_tv_mean": 0.03774147621233467,
+   "seconds": 30.903
+  },
+  "case": {
+   "n": 200,
+   "raw": {
+    "acc": 0.85,
+    "macro_f1": 0.8376344086021505,
+    "ece": 0.0980334687407208,
+    "cov@5%": 0.765,
+    "mean_confidence": 0.9466804633423501,
+    "mean_answer_mass": 1.0
+   },
+   "L0": {
+    "acc": 0.87,
+    "macro_f1": 0.8591397849462367,
+    "ece": 0.09005384158998109,
+    "cov@5%": 0.755,
+    "mean_confidence": 0.9476593055485796,
+    "mean_answer_mass": 1.0
+   },
+   "correction_tv_mean": 0.03774147621233467,
+   "seconds": 29.549
+  },
+  "reverse_words": {
+   "n": 200,
+   "raw": {
+    "acc": 0.85,
+    "macro_f1": 0.8358422939068101,
+    "ece": 0.1139469137401232,
+    "cov@5%": 0.725,
+    "mean_confidence": 0.9536884585740235,
+    "mean_answer_mass": 1.0
+   },
+   "L0": {
+    "acc": 0.83,
+    "macro_f1": 0.8197132616487456,
+    "ece": 0.12169298310073688,
+    "cov@5%": 0.72,
+    "mean_confidence": 0.9516929831007368,
+    "mean_answer_mass": 1.0
+   },
+   "correction_tv_mean": 0.042494924853267946,
+   "seconds": 29.577
+  }
+ }
+}

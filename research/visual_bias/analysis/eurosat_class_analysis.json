@@ -1,0 +1,420 @@
+{
+ "2B": {
+  "raw_position_marginal": {
+   "annual crop land": 0.11212428589450227,
+   "forest": 0.044412908093785716,
+   "brushland or shrubland": 0.19482703718302233,
+   "highway or road": 0.20059539234639137,
+   "industrial buildings or commercial buildings": 0.07611750698362894,
+   "pasture land": 0.07443730842266046,
+   "permanent crop land": 0.017533819738808878,
+   "residential buildings or homes or apartments": 0.1452018128133651,
+   "river": 0.12206745539454819,
+   "lake or sea": 0.012682473129286208
+  },
+  "corr_marginal_vs_raw_minus_L0": 0.504530026921478,
+  "per_class": {
+   "annual crop land": {
+    "n": 107,
+    "raw_acc": 0.514018691588785,
+    "L0_acc": 0.24299065420560748
+   },
+   "forest": {
+    "n": 120,
+    "raw_acc": 0.15833333333333333,
+    "L0_acc": 0.2833333333333333
+   },
+   "brushland or shrubland": {
+    "n": 115,
+    "raw_acc": 0.7391304347826086,
+    "L0_acc": 0.7043478260869566
+   },
+   "highway or road": {
+    "n": 98,
+    "raw_acc": 0.9387755102040817,
+    "L0_acc": 0.9489795918367347
+   },
+   "industrial buildings or commercial buildings": {
+    "n": 86,
+    "raw_acc": 0.813953488372093,
+    "L0_acc": 0.813953488372093
+   },
+   "pasture land": {
+    "n": 67,
+    "raw_acc": 0.4626865671641791,
+    "L0_acc": 0.6119402985074627
+   },
+   "permanent crop land": {
+    "n": 103,
+    "raw_acc": 0.009708737864077669,
+    "L0_acc": 0.20388349514563106
+   },
+   "residential buildings or homes or apartments": {
+    "n": 111,
+    "raw_acc": 0.954954954954955,
+    "L0_acc": 0.954954954954955
+   },
+   "river": {
+    "n": 85,
+    "raw_acc": 0.7058823529411765,
+    "L0_acc": 0.6235294117647059
+   },
+   "lake or sea": {
+    "n": 108,
+    "raw_acc": 0.018518518518518517,
+    "L0_acc": 0.09259259259259259
+   }
+  },
+  "pasture_confusions": {
+   "pasture land": 31,
+   "brushland or shrubland": 11,
+   "river": 7,
+   "annual crop land": 5
+  },
+  "river_confusions": {
+   "river": 60,
+   "highway or road": 10,
+   "residential buildings or homes or apartments": 8,
+   "lake or sea": 4
+  }
+ },
+ "4B": {
+  "raw_position_marginal": {
+   "annual crop land": 0.17611367150267665,
+   "forest": 0.22673397518770505,
+   "brushland or shrubland": 0.08949796966966264,
+   "highway or road": 0.1091525076070678,
+   "industrial buildings or commercial buildings": 0.078147916665476,
+   "pasture land": 0.03123597253203265,
+   "permanent crop land": 0.0004923165258151532,
+   "residential buildings or homes or apartments": 0.14327845637193054,
+   "river": 0.0648706209063839,
+   "lake or sea": 0.08047659303125031
+  },
+  "corr_marginal_vs_raw_minus_L0": 0.6398863691934431,
+  "per_class": {
+   "annual crop land": {
+    "n": 107,
+    "raw_acc": 0.5514018691588785,
+    "L0_acc": 0.35514018691588783
+   },
+   "forest": {
+    "n": 120,
+    "raw_acc": 0.825,
+    "L0_acc": 0.7416666666666667
+   },
+   "brushland or shrubland": {
+    "n": 115,
+    "raw_acc": 0.4608695652173913,
+    "L0_acc": 0.3217391304347826
+   },
+   "highway or road": {
+    "n": 98,
+    "raw_acc": 0.826530612244898,
+    "L0_acc": 0.8061224489795918
+   },
+   "industrial buildings or commercial buildings": {
+    "n": 86,
+    "raw_acc": 0.7325581395348837,
+    "L0_acc": 0.6976744186046512
+   },
+   "pasture land": {
+    "n": 67,
+    "raw_acc": 0.29850746268656714,
+    "L0_acc": 0.5074626865671642
+   },
+   "permanent crop land": {
+    "n": 103,
+    "raw_acc": 0.0,
+    "L0_acc": 0.038834951456310676
+   },
+   "residential buildings or homes or apartments": {
+    "n": 111,
+    "raw_acc": 0.9369369369369369,
+    "L0_acc": 0.9459459459459459
+   },
+   "river": {
+    "n": 85,
+    "raw_acc": 0.6235294117647059,
+    "L0_acc": 0.6588235294117647
+   },
+   "lake or sea": {
+    "n": 108,
+    "raw_acc": 0.37962962962962965,
+    "L0_acc": 0.39814814814814814
+   }
+  },
+  "pasture_confusions": {
+   "annual crop land": 25,
+   "pasture land": 20,
+   "forest": 9,
+   "brushland or shrubland": 5
+  },
+  "river_confusions": {
+   "river": 53,
+   "lake or sea": 10,
+   "residential buildings or homes or apartments": 8,
+   "highway or road": 6
+  }
+ },
+ "8B": {
+  "raw_position_marginal": {
+   "annual crop land": 0.1745292560004919,
+   "forest": 0.14887202772603894,
+   "brushland or shrubland": 0.11634621773441924,
+   "highway or road": 0.10421142166712244,
+   "industrial buildings or commercial buildings": 0.06900274969077255,
+   "pasture land": 0.020259838610336787,
+   "permanent crop land": 2.5326186895200096e-05,
+   "residential buildings or homes or apartments": 0.14273568026664388,
+   "river": 0.08899994184777393,
+   "lake or sea": 0.13501754026950552
+  },
+  "corr_marginal_vs_raw_minus_L0": 0.027484336230934065,
+  "per_class": {
+   "annual crop land": {
+    "n": 107,
+    "raw_acc": 0.5514018691588785,
+    "L0_acc": 0.4485981308411215
+   },
+   "forest": {
+    "n": 120,
+    "raw_acc": 0.38333333333333336,
+    "L0_acc": 0.375
+   },
+   "brushland or shrubland": {
+    "n": 115,
+    "raw_acc": 0.6956521739130435,
+    "L0_acc": 0.5304347826086957
+   },
+   "highway or road": {
+    "n": 98,
+    "raw_acc": 0.7653061224489796,
+    "L0_acc": 0.8571428571428571
+   },
+   "industrial buildings or commercial buildings": {
+    "n": 86,
+    "raw_acc": 0.6744186046511628,
+    "L0_acc": 0.6046511627906976
+   },
+   "pasture land": {
+    "n": 67,
+    "raw_acc": 0.23880597014925373,
+    "L0_acc": 0.3283582089552239
+   },
+   "permanent crop land": {
+    "n": 103,
+    "raw_acc": 0.0,
+    "L0_acc": 0.0
+   },
+   "residential buildings or homes or apartments": {
+    "n": 111,
+    "raw_acc": 0.9099099099099099,
+    "L0_acc": 0.963963963963964
+   },
+   "river": {
+    "n": 85,
+    "raw_acc": 0.7176470588235294,
+    "L0_acc": 0.611764705882353
+   },
+   "lake or sea": {
+    "n": 108,
+    "raw_acc": 0.4074074074074074,
+    "L0_acc": 0.6944444444444444
+   }
+  },
+  "pasture_confusions": {
+   "annual crop land": 26,
+   "pasture land": 16,
+   "river": 9,
+   "forest": 7
+  },
+  "river_confusions": {
+   "river": 61,
+   "highway or road": 10,
+   "lake or sea": 8,
+   "residential buildings or homes or apartments": 2
+  }
+ },
+ "7B": {
+  "raw_position_marginal": {
+   "annual crop land": 0.08299878284139081,
+   "forest": 0.2835458703868535,
+   "brushland or shrubland": 0.16618734449991956,
+   "highway or road": 0.07735028995942897,
+   "industrial buildings or commercial buildings": 0.14006300390644813,
+   "pasture land": 0.04860768498404341,
+   "permanent crop land": 0.0228476878041557,
+   "residential buildings or homes or apartments": 0.08006790839985727,
+   "river": 0.05475543360405223,
+   "lake or sea": 0.04357599361385035
+  },
+  "corr_marginal_vs_raw_minus_L0": 0.4683167169952474,
+  "per_class": {
+   "annual crop land": {
+    "n": 107,
+    "raw_acc": 0.22429906542056074,
+    "L0_acc": 0.12149532710280374
+   },
+   "forest": {
+    "n": 120,
+    "raw_acc": 0.9,
+    "L0_acc": 0.8583333333333333
+   },
+   "brushland or shrubland": {
+    "n": 115,
+    "raw_acc": 0.5391304347826087,
+    "L0_acc": 0.4608695652173913
+   },
+   "highway or road": {
+    "n": 98,
+    "raw_acc": 0.3673469387755102,
+    "L0_acc": 0.3673469387755102
+   },
+   "industrial buildings or commercial buildings": {
+    "n": 86,
+    "raw_acc": 0.7906976744186046,
+    "L0_acc": 0.7093023255813954
+   },
+   "pasture land": {
+    "n": 67,
+    "raw_acc": 0.04477611940298507,
+    "L0_acc": 0.029850746268656716
+   },
+   "permanent crop land": {
+    "n": 103,
+    "raw_acc": 0.0,
+    "L0_acc": 0.0
+   },
+   "residential buildings or homes or apartments": {
+    "n": 111,
+    "raw_acc": 0.40540540540540543,
+    "L0_acc": 0.4864864864864865
+   },
+   "river": {
+    "n": 85,
+    "raw_acc": 0.21176470588235294,
+    "L0_acc": 0.25882352941176473
+   },
+   "lake or sea": {
+    "n": 108,
+    "raw_acc": 0.1388888888888889,
+    "L0_acc": 0.2037037037037037
+   }
+  },
+  "pasture_confusions": {
+   "forest": 44,
+   "annual crop land": 13,
+   "brushland or shrubland": 3,
+   "pasture land": 3
+  },
+  "river_confusions": {
+   "forest": 24,
+   "river": 18,
+   "highway or road": 18,
+   "industrial buildings or commercial buildings": 10
+  }
+ },
+ "image_stats": {
+  "annual crop land": {
+   "n": 107,
+   "R": 0.524474522760333,
+   "G": 0.48179586926768436,
+   "B": 0.4652248098056398,
+   "G_minus_R": -0.042678653492648655,
+   "saturation": 0.24356518015423895,
+   "gray_sd": 0.10141736218652002,
+   "abs_gradient": 0.029534768216736333
+  },
+  "brushland or shrubland": {
+   "n": 115,
+   "R": 0.38464874553761663,
+   "G": 0.38753821331521593,
+   "B": 0.410476026348041,
+   "G_minus_R": 0.002889467777599297,
+   "saturation": 0.18605306913957068,
+   "gray_sd": 0.06050658614568607,
+   "abs_gradient": 0.04191004783555934
+  },
+  "forest": {
+   "n": 120,
+   "R": 0.15251435323478135,
+   "G": 0.25301195331648285,
+   "B": 0.2973195513556873,
+   "G_minus_R": 0.1004976000817015,
+   "saturation": 0.49359126904475376,
+   "gray_sd": 0.013410256350993601,
+   "abs_gradient": 0.014761180706850641
+  },
+  "highway or road": {
+   "n": 98,
+   "R": 0.3490072200755301,
+   "G": 0.3779255159094862,
+   "B": 0.40452405571603295,
+   "G_minus_R": 0.02891829583395611,
+   "saturation": 0.2813085619544403,
+   "gray_sd": 0.08506074733539781,
+   "abs_gradient": 0.048909060978888905
+  },
+  "industrial buildings or commercial buildings": {
+   "n": 86,
+   "R": 0.4695172784320862,
+   "G": 0.478514033020549,
+   "B": 0.5174015043426536,
+   "G_minus_R": 0.00899675458846283,
+   "saturation": 0.17358067588469256,
+   "gray_sd": 0.15651500452124228,
+   "abs_gradient": 0.10310839398205449
+  },
+  "lake or sea": {
+   "n": 108,
+   "R": 0.18616347634974037,
+   "G": 0.28549685010723486,
+   "B": 0.34783865513797885,
+   "G_minus_R": 0.09933337375749449,
+   "saturation": 0.49989091629083715,
+   "gray_sd": 0.011447416743795312,
+   "abs_gradient": 0.006685696826741671
+  },
+  "pasture land": {
+   "n": 67,
+   "R": 0.24968826878932504,
+   "G": 0.35459220156112586,
+   "B": 0.3863085480227464,
+   "G_minus_R": 0.10490393277180082,
+   "saturation": 0.36824961273715984,
+   "gray_sd": 0.038074036224582844,
+   "abs_gradient": 0.02089893378578629
+  },
+  "permanent crop land": {
+   "n": 103,
+   "R": 0.4766745918255023,
+   "G": 0.45141227892097413,
+   "B": 0.4426099148700799,
+   "G_minus_R": -0.025262312904528184,
+   "saturation": 0.193876564707875,
+   "gray_sd": 0.08282140338524165,
+   "abs_gradient": 0.052233546690880595
+  },
+  "residential buildings or homes or apartments": {
+   "n": 111,
+   "R": 0.37726095523372577,
+   "G": 0.3957531779251645,
+   "B": 0.4351798748426774,
+   "G_minus_R": 0.018492222691438742,
+   "saturation": 0.21133886024044113,
+   "gray_sd": 0.07468750425584712,
+   "abs_gradient": 0.08111222508689828
+  },
+  "river": {
+   "n": 85,
+   "R": 0.269450523086074,
+   "G": 0.3429179394643852,
+   "B": 0.38153642454223885,
+   "G_minus_R": 0.07346741637831122,
+   "saturation": 0.34206161537367924,
+   "gray_sd": 0.07488011663473305,
+   "abs_gradient": 0.035130368051359974
+  }
+ }
+}

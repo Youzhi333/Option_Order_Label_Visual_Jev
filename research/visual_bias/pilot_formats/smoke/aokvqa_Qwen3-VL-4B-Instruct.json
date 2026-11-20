@@ -1,0 +1,179 @@
+{
+ "dataset": "aokvqa",
+ "model": "Qwen/Qwen3-VL-4B-Instruct",
+ "n": 20,
+ "limit": 20,
+ "seed": 0,
+ "formats": [
+  "dot",
+  "paren",
+  "colon",
+  "option"
+ ],
+ "env": {
+  "date": "2026-11-07T12:13:01",
+  "python": "3.12.4",
+  "anyjev": "0.3.0",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.20.2",
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "dtype": "bfloat16",
+  "batch_size": 1,
+  "max_pixels": 200704
+ },
+ "metrics": {
+  "dot": {
+   "raw": {
+    "acc": 0.85,
+    "macro_f1": 0.85,
+    "ece": 0.13929243183198337,
+    "cov@5%": 0.8,
+    "mean_confidence": 0.9892924318319833,
+    "mean_answer_mass": 1.0
+   },
+   "L0": {
+    "acc": 0.9,
+    "macro_f1": 0.9,
+    "ece": 0.04373185734377179,
+    "cov@5%": 0.85,
+    "mean_confidence": 0.9433205390505985,
+    "mean_answer_mass": 1.0
+   },
+   "flip_raw": 0.15,
+   "flip_L0": 0.1,
+   "correction_tv_mean": 0.07209907720815079,
+   "seconds": 9.253,
+   "bootstrap": {
+    "raw_acc": {
+     "mean": 0.85,
+     "ci95": [
+      0.7,
+      1.0
+     ]
+    },
+    "L0_acc": {
+     "mean": 0.9,
+     "ci95": [
+      0.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "paren": {
+   "raw": {
+    "acc": 0.85,
+    "macro_f1": 0.85,
+    "ece": 0.104815388459443,
+    "cov@5%": 0.8,
+    "mean_confidence": 0.954815388459443,
+    "mean_answer_mass": 1.0
+   },
+   "L0": {
+    "acc": 0.9,
+    "macro_f1": 0.9,
+    "ece": 0.04126784154579934,
+    "cov@5%": 0.9,
+    "mean_confidence": 0.9403481139642189,
+    "mean_answer_mass": 1.0
+   },
+   "flip_raw": 0.15,
+   "flip_L0": 0.05,
+   "correction_tv_mean": 0.08724383285574948,
+   "seconds": 8.858,
+   "bootstrap": {
+    "raw_acc": {
+     "mean": 0.85,
+     "ci95": [
+      0.7,
+      1.0
+     ]
+    },
+    "L0_acc": {
+     "mean": 0.9,
+     "ci95": [
+      0.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "colon": {
+   "raw": {
+    "acc": 0.9,
+    "macro_f1": 0.9,
+    "ece": 0.13488415211284305,
+    "cov@5%": 0.8,
+    "mean_confidence": 0.9637110890498131,
+    "mean_answer_mass": 1.0
+   },
+   "L0": {
+    "acc": 0.9,
+    "macro_f1": 0.9,
+    "ece": 0.06785538509984096,
+    "cov@5%": 0.9,
+    "mean_confidence": 0.9385746999511232,
+    "mean_answer_mass": 1.0
+   },
+   "flip_raw": 0.15,
+   "flip_L0": 0.1,
+   "correction_tv_mean": 0.08238948282024931,
+   "seconds": 8.973,
+   "bootstrap": {
+    "raw_acc": {
+     "mean": 0.9,
+     "ci95": [
+      0.75,
+      1.0
+     ]
+    },
+    "L0_acc": {
+     "mean": 0.9,
+     "ci95": [
+      0.75,
+      1.0
+     ]
+    }
+   }
+  },
+  "option": {
+   "raw": {
+    "acc": 0.9,
+    "macro_f1": 0.9,
+    "ece": 0.11330344359156402,
+    "cov@5%": 0.8,
+    "mean_confidence": 0.9862349595574763,
+    "mean_answer_mass": 1.0
+   },
+   "L0": {
+    "acc": 0.9,
+    "macro_f1": 0.9,
+    "ece": 0.07153023538951216,
+    "cov@5%": 0.9,
+    "mean_confidence": 0.9525992451078237,
+    "mean_answer_mass": 1.0
+   },
+   "flip_raw": 0.15,
+   "flip_L0": 0.1,
+   "correction_tv_mean": 0.05247499762229642,
+   "seconds": 8.968,
+   "bootstrap": {
+    "raw_acc": {
+     "mean": 0.9,
+     "ci95": [
+      0.75,
+      1.0
+     ]
+    },
+    "L0_acc": {
+     "mean": 0.9,
+     "ci95": [
+      0.75,
+      1.0
+     ]
+    }
+   }
+  }
+ },
+ "per_item": []
+}

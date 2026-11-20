@@ -1,0 +1,66 @@
+{
+ "cells": 40,
+ "families": {
+  "Qwen": 28,
+  "LLaVA-OneVision": 4,
+  "LLaVA-NeXT": 4,
+  "Idefics3": 4
+ },
+ "means": {
+  "Idefics3": 3.372717707347808,
+  "LLaVA-NeXT": 1.9710622373579998,
+  "LLaVA-OneVision": 0.11164571664866318,
+  "Qwen": 1.0194410800697544
+ },
+ "family_stats": {
+  "Idefics3": {
+   "cells": 4,
+   "mean_delta": 3.372717707347808,
+   "mean_ci95_cells": [
+    0.9454354146956112,
+    5.8870087336244605
+   ],
+   "sig_gains": 3,
+   "sig_losses": 0
+  },
+  "LLaVA-NeXT": {
+   "cells": 4,
+   "mean_delta": 1.9710622373579998,
+   "mean_ci95_cells": [
+    0.47148365530544356,
+    3.749999999999999
+   ],
+   "sig_gains": 2,
+   "sig_losses": 0
+  },
+  "LLaVA-OneVision": {
+   "cells": 4,
+   "mean_delta": 0.11164571664866318,
+   "mean_ci95_cells": [
+    -1.4003275109170277,
+    1.2619732275656936
+   ],
+   "sig_gains": 1,
+   "sig_losses": 0
+  },
+  "Qwen": {
+   "cells": 28,
+   "mean_delta": 1.0194410800697546,
+   "mean_ci95_cells": [
+    0.4893211611530253,
+    1.572886553240294
+   ],
+   "sig_gains": 8,
+   "sig_losses": 1
+  }
+ },
+ "overall_mean": 1.2591513221842752,
+ "mixed": {
+  "mean": 1.4398094148091214,
+  "ci95": [
+   0.6041041942968164,
+   2.2755146353214264
+  ],
+  "p": 0.0007334545134576957
+ }
+}

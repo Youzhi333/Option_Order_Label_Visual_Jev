@@ -1,0 +1,78 @@
+{
+ "eurosat": {
+  "Qwen3-VL-2B-Instruct": {
+   "train": 500,
+   "test": 500,
+   "no_prior": 0.534,
+   "heldout_prefix": 0.566,
+   "in_sample": 0.564,
+   "gain_heldout_pp": 3.1999999999999917,
+   "gain_insample_pp": 2.9999999999999916
+  },
+  "Qwen3-VL-4B-Instruct": {
+   "train": 500,
+   "test": 500,
+   "no_prior": 0.514,
+   "heldout_prefix": 0.526,
+   "in_sample": 0.528,
+   "gain_heldout_pp": 1.200000000000001,
+   "gain_insample_pp": 1.4000000000000012
+  },
+  "Qwen3-VL-8B-Instruct": {
+   "train": 500,
+   "test": 500,
+   "no_prior": 0.544,
+   "heldout_prefix": 0.556,
+   "in_sample": 0.558,
+   "gain_heldout_pp": 1.200000000000001,
+   "gain_insample_pp": 1.4000000000000012
+  },
+  "Qwen2_5-VL-7B-Instruct": {
+   "train": 500,
+   "test": 500,
+   "no_prior": 0.34,
+   "heldout_prefix": 0.38,
+   "in_sample": 0.388,
+   "gain_heldout_pp": 3.9999999999999982,
+   "gain_insample_pp": 4.799999999999999
+  }
+ },
+ "pets": {
+  "Qwen3-VL-2B-Instruct": {
+   "train": 500,
+   "test": 500,
+   "no_prior": 0.826,
+   "heldout_prefix": 0.844,
+   "in_sample": 0.848,
+   "gain_heldout_pp": 1.8000000000000016,
+   "gain_insample_pp": 2.200000000000002
+  },
+  "Qwen3-VL-4B-Instruct": {
+   "train": 500,
+   "test": 500,
+   "no_prior": 0.896,
+   "heldout_prefix": 0.902,
+   "in_sample": 0.9,
+   "gain_heldout_pp": 0.6000000000000005,
+   "gain_insample_pp": 0.40000000000000036
+  },
+  "Qwen3-VL-8B-Instruct": {
+   "train": 500,
+   "test": 500,
+   "no_prior": 0.922,
+   "heldout_prefix": 0.924,
+   "in_sample": 0.924,
+   "gain_heldout_pp": 0.20000000000000018,
+   "gain_insample_pp": 0.20000000000000018
+  },
+  "Qwen2_5-VL-7B-Instruct": {
+   "train": 500,
+   "test": 500,
+   "no_prior": 0.938,
+   "heldout_prefix": 0.944,
+   "in_sample": 0.948,
+   "gain_heldout_pp": 0.6000000000000005,
+   "gain_insample_pp": 1.0000000000000009
+  }
+ }
+}

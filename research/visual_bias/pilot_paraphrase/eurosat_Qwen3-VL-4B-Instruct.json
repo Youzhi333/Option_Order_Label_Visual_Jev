@@ -1,0 +1,109 @@
+{
+ "dataset": "eurosat",
+ "model": "Qwen/Qwen3-VL-4B-Instruct",
+ "limit": 200,
+ "seed": 0,
+ "variants": [
+  "original",
+  "case",
+  "synonym",
+  "reverse_words"
+ ],
+ "env": {
+  "date": "2026-11-08T09:31:40",
+  "python": "3.12.4",
+  "anyjev": "0.3.0",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.20.2",
+  "gpu": "NVIDIA GeForce RTX 4090 D",
+  "dtype": "bfloat16",
+  "batch_size": 2,
+  "max_pixels": 200704
+ },
+ "metrics": {
+  "original": {
+   "n": 200,
+   "raw": {
+    "acc": 0.53,
+    "macro_f1": 0.4962281743135633,
+    "ece": 0.3750065624419561,
+    "cov@5%": 0.235,
+    "mean_confidence": 0.9047020753247801,
+    "mean_answer_mass": 1.0
+   },
+   "L0": {
+    "acc": 0.525,
+    "macro_f1": 0.5021563948219296,
+    "ece": 0.38590436823547947,
+    "cov@5%": 0.22,
+    "mean_confidence": 0.9087211237444127,
+    "mean_answer_mass": 1.0
+   },
+   "correction_tv_mean": 0.12293263371652503,
+   "seconds": 66.166
+  },
+  "case": {
+   "n": 200,
+   "raw": {
+    "acc": 0.53,
+    "macro_f1": 0.4962281743135633,
+    "ece": 0.3750065624419561,
+    "cov@5%": 0.235,
+    "mean_confidence": 0.9047020753247801,
+    "mean_answer_mass": 1.0
+   },
+   "L0": {
+    "acc": 0.525,
+    "macro_f1": 0.5021563948219296,
+    "ece": 0.38590436823547947,
+    "cov@5%": 0.22,
+    "mean_confidence": 0.9087211237444127,
+    "mean_answer_mass": 1.0
+   },
+   "correction_tv_mean": 0.12293263371652503,
+   "seconds": 66.391
+  },
+  "synonym": {
+   "n": 200,
+   "raw": {
+    "acc": 0.47,
+    "macro_f1": 0.43936847797461615,
+    "ece": 0.4497002852775882,
+    "cov@5%": 0.005,
+    "mean_confidence": 0.9197002852775883,
+    "mean_answer_mass": 1.0
+   },
+   "L0": {
+    "acc": 0.455,
+    "macro_f1": 0.42521499840155946,
+    "ece": 0.4819044950956244,
+    "cov@5%": 0.075,
+    "mean_confidence": 0.9369044950956241,
+    "mean_answer_mass": 1.0
+   },
+   "correction_tv_mean": 0.1297194219045963,
+   "seconds": 62.146
+  },
+  "reverse_words": {
+   "n": 200,
+   "raw": {
+    "acc": 0.54,
+    "macro_f1": 0.503552845992256,
+    "ece": 0.40059710115703584,
+    "cov@5%": 0.185,
+    "mean_confidence": 0.9272035059625032,
+    "mean_answer_mass": 1.0
+   },
+   "L0": {
+    "acc": 0.485,
+    "macro_f1": 0.4510878949114243,
+    "ece": 0.4326278978528972,
+    "cov@5%": 0.2,
+    "mean_confidence": 0.9176278978528972,
+    "mean_answer_mass": 1.0
+   },
+   "correction_tv_mean": 0.10294815703993447,
+   "seconds": 66.642
+  }
+ }
+}

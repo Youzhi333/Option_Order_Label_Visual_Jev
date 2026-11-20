@@ -1,0 +1,244 @@
+{
+ "dataset": "eurosat",
+ "n": 1000,
+ "limit": 1000,
+ "seed": 0,
+ "models": {
+  "Qwen/Qwen3-VL-2B-Instruct": {
+   "metrics": {
+    "pw_grey_a0": {
+     "acc": 0.524,
+     "macro_f1": 0.49418416149990796,
+     "ece": 0.15213195700721596,
+     "cov@5%": 0.158,
+     "mean_confidence": 0.674069838176082,
+     "mean_answer_mass": 1.0,
+     "seconds": 104.881
+    },
+    "pw_grey_a0.25": {
+     "acc": 0.553,
+     "macro_f1": 0.5233913845321662,
+     "ece": 0.0954614807439298,
+     "cov@5%": 0.172,
+     "mean_confidence": 0.6427341767358152,
+     "mean_answer_mass": 1.0,
+     "seconds": 104.89
+    },
+    "pw_grey_a0.5": {
+     "acc": 0.585,
+     "macro_f1": 0.5620057962998014,
+     "ece": 0.04184706231913707,
+     "cov@5%": 0.222,
+     "mean_confidence": 0.6160294722547511,
+     "mean_answer_mass": 1.0,
+     "seconds": 104.898
+    },
+    "pw_grey_a0.75": {
+     "acc": 0.609,
+     "macro_f1": 0.5862730396730922,
+     "ece": 0.0467345418292236,
+     "cov@5%": 0.229,
+     "mean_confidence": 0.60756794227152,
+     "mean_answer_mass": 1.0,
+     "seconds": 104.907
+    },
+    "pw_grey_a1": {
+     "acc": 0.629,
+     "macro_f1": 0.6022206828114209,
+     "ece": 0.10258610211704997,
+     "cov@5%": 0.207,
+     "mean_confidence": 0.6182160697159433,
+     "mean_answer_mass": 1.0,
+     "seconds": 104.915
+    },
+    "grey_only": {
+     "acc": 0.115,
+     "macro_f1": 0.02062780269058296,
+     "ece": 0.38572488622597967,
+     "cov@5%": 0.0,
+     "mean_confidence": 0.5007248862259797,
+     "mean_answer_mass": 1.0,
+     "seconds": 104.921
+    }
+   },
+   "out": "research/visual_bias/pilot_pointwise_grey/eurosat_Qwen3-VL-2B-Instruct.json"
+  },
+  "Qwen/Qwen3-VL-4B-Instruct": {
+   "metrics": {
+    "pw_grey_a0": {
+     "acc": 0.557,
+     "macro_f1": 0.5382574562701617,
+     "ece": 0.3079856886779504,
+     "cov@5%": 0.271,
+     "mean_confidence": 0.8649856886779504,
+     "mean_answer_mass": 1.0,
+     "seconds": 264.091
+    },
+    "pw_grey_a0.25": {
+     "acc": 0.563,
+     "macro_f1": 0.5413146723640441,
+     "ece": 0.3006764622838548,
+     "cov@5%": 0.215,
+     "mean_confidence": 0.8636764622838548,
+     "mean_answer_mass": 1.0,
+     "seconds": 264.1
+    },
+    "pw_grey_a0.5": {
+     "acc": 0.556,
+     "macro_f1": 0.5293394729618057,
+     "ece": 0.31115549570427703,
+     "cov@5%": 0.182,
+     "mean_confidence": 0.867155495704277,
+     "mean_answer_mass": 1.0,
+     "seconds": 264.109
+    },
+    "pw_grey_a0.75": {
+     "acc": 0.544,
+     "macro_f1": 0.5149791229002619,
+     "ece": 0.3322418620562123,
+     "cov@5%": 0.143,
+     "mean_confidence": 0.8762418620562124,
+     "mean_answer_mass": 1.0,
+     "seconds": 264.117
+    },
+    "pw_grey_a1": {
+     "acc": 0.522,
+     "macro_f1": 0.48490417499645033,
+     "ece": 0.3611867798453796,
+     "cov@5%": 0.131,
+     "mean_confidence": 0.8831867798453796,
+     "mean_answer_mass": 1.0,
+     "seconds": 264.126
+    },
+    "grey_only": {
+     "acc": 0.115,
+     "macro_f1": 0.02062780269058296,
+     "ece": 0.7433865936404839,
+     "cov@5%": 0.0,
+     "mean_confidence": 0.8583865936404839,
+     "mean_answer_mass": 1.0,
+     "seconds": 264.132
+    }
+   },
+   "out": "research/visual_bias/pilot_pointwise_grey/eurosat_Qwen3-VL-4B-Instruct.json"
+  },
+  "Qwen/Qwen3-VL-8B-Instruct": {
+   "metrics": {
+    "pw_grey_a0": {
+     "acc": 0.538,
+     "macro_f1": 0.5178465881815297,
+     "ece": 0.3469023240375698,
+     "cov@5%": 0.025,
+     "mean_confidence": 0.8849023240375697,
+     "mean_answer_mass": 1.0,
+     "seconds": 376.255
+    },
+    "pw_grey_a0.25": {
+     "acc": 0.537,
+     "macro_f1": 0.5179473700615861,
+     "ece": 0.35243835202324864,
+     "cov@5%": 0.024,
+     "mean_confidence": 0.8894383520232487,
+     "mean_answer_mass": 1.0,
+     "seconds": 376.264
+    },
+    "pw_grey_a0.5": {
+     "acc": 0.537,
+     "macro_f1": 0.5137675092429683,
+     "ece": 0.34770110597450105,
+     "cov@5%": 0.028,
+     "mean_confidence": 0.8847011059745009,
+     "mean_answer_mass": 1.0,
+     "seconds": 376.273
+    },
+    "pw_grey_a0.75": {
+     "acc": 0.531,
+     "macro_f1": 0.5038517895405591,
+     "ece": 0.35112820944944967,
+     "cov@5%": 0.021,
+     "mean_confidence": 0.8821282094494496,
+     "mean_answer_mass": 1.0,
+     "seconds": 376.281
+    },
+    "pw_grey_a1": {
+     "acc": 0.508,
+     "macro_f1": 0.47450283276521077,
+     "ece": 0.36923957876884667,
+     "cov@5%": 0.011,
+     "mean_confidence": 0.8772395787688467,
+     "mean_answer_mass": 1.0,
+     "seconds": 376.29
+    },
+    "grey_only": {
+     "acc": 0.108,
+     "macro_f1": 0.019494584837545126,
+     "ece": 0.6958353158405532,
+     "cov@5%": 0.0,
+     "mean_confidence": 0.8038353158405532,
+     "mean_answer_mass": 1.0,
+     "seconds": 376.296
+    }
+   },
+   "out": "research/visual_bias/pilot_pointwise_grey/eurosat_Qwen3-VL-8B-Instruct.json"
+  },
+  "Qwen/Qwen2.5-VL-7B-Instruct": {
+   "metrics": {
+    "pw_grey_a0": {
+     "acc": 0.355,
+     "macro_f1": 0.3115878531576038,
+     "ece": 0.10485973635213851,
+     "cov@5%": 0.002,
+     "mean_confidence": 0.4552877998834283,
+     "mean_answer_mass": 1.0,
+     "seconds": 321.474
+    },
+    "pw_grey_a0.25": {
+     "acc": 0.354,
+     "macro_f1": 0.3127090934546771,
+     "ece": 0.10433226481786086,
+     "cov@5%": 0.003,
+     "mean_confidence": 0.457974695044441,
+     "mean_answer_mass": 1.0,
+     "seconds": 321.482
+    },
+    "pw_grey_a0.5": {
+     "acc": 0.348,
+     "macro_f1": 0.3059164960079273,
+     "ece": 0.11625052219648466,
+     "cov@5%": 0.002,
+     "mean_confidence": 0.46425052219648466,
+     "mean_answer_mass": 1.0,
+     "seconds": 321.491
+    },
+    "pw_grey_a0.75": {
+     "acc": 0.345,
+     "macro_f1": 0.31096291681213833,
+     "ece": 0.13092699013223888,
+     "cov@5%": 0.002,
+     "mean_confidence": 0.4730806018032083,
+     "mean_answer_mass": 1.0,
+     "seconds": 321.499
+    },
+    "pw_grey_a1": {
+     "acc": 0.331,
+     "macro_f1": 0.2936639778554627,
+     "ece": 0.15232090866040904,
+     "cov@5%": 0.001,
+     "mean_confidence": 0.48332090866040905,
+     "mean_answer_mass": 1.0,
+     "seconds": 321.508
+    },
+    "grey_only": {
+     "acc": 0.098,
+     "macro_f1": 0.01785063752276867,
+     "ece": 0.14552287538279737,
+     "cov@5%": 0.0,
+     "mean_confidence": 0.24352287538279738,
+     "mean_answer_mass": 1.0,
+     "seconds": 321.514
+    }
+   },
+   "out": "research/visual_bias/pilot_pointwise_grey/eurosat_Qwen2_5-VL-7B-Instruct.json"
+  }
+ }
+}
