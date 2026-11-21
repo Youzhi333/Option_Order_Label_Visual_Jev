@@ -4,7 +4,7 @@ Code and result data for the paper:
 
 > **Option Order and Labels in Jev-Style Visual Decisions:  
 > What Training-Free Debiasing Transfers from Text to Vision**  
-> CVPR 2027 submission
+> arXiv
 
 This repository accompanies the paper's experiments on **Jev-style visual
 decisions**: a typed, label-restricted readout in which one prefill produces a
@@ -294,11 +294,11 @@ following the original dataset and checkpoint licenses.
 Citation information will be updated after publication.
 
 ```bibtex
-@misc{visualjevoptionbias2027,
+@misc{visualjevoptionbias2026,
   title  = {Option Order and Labels in Jev-Style Visual Decisions:
             What Training-Free Debiasing Transfers from Text to Vision},
-  year   = {2027},
-  note   = {CVPR 2027 submission}
+  year   = {2026},
+  note   = {arXiv}
 }
 ```
 
