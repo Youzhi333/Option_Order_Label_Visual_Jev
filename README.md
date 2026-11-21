@@ -26,8 +26,9 @@ The self-distilled path is outside the paper's scope and is not included.
 - **Accuracy gains are family-dependent.** L0's accuracy improvement is not
   uniform across model families or datasets; stability transfers more reliably
   than accuracy.
-- **Pointwise scoring usually loses** on the Qwen grid, but the ranking changes
-  on full-cell non-Qwen evaluations. Pets is the main exception.
+- **Pointwise scoring usually loses** on the Qwen grid, but the ranking on
+  full-cell non-Qwen evaluations is family- and dataset-dependent (Pets is one
+  exception).
 - **A label prior helps only when it is estimable.** Per-item VQA supplies too
   few repeated question/option keys; on open-set VQA the pooled "prior" tracks
   correctness rather than bias.
@@ -72,9 +73,9 @@ The self-distilled path is outside the paper's scope and is not included.
 └── LICENSE
 ```
 
-The repository is about **142 MB** uncompressed. It contains no model weights and
-no dataset images: the loaders download public checkpoints and evaluation
-splits at run time.
+The working tree is about **142 MB** uncompressed; Git metadata is additional.
+It contains no model weights and no dataset images: the loaders download public
+checkpoints and evaluation splits at run time.
 
 ---
 
@@ -88,7 +89,7 @@ All model runs used bfloat16, `model.eval()`, no gradients, and a
 ```bash
 python -m venv .venv
 source .venv/bin/activate
-python -m pip install -e ".[hf,vlm,data,dev]"
+python -m pip install -e ".[hf,vlm,data,dev,analysis]"
 ```
 
 Or install the tested dependency ranges directly:
@@ -241,7 +242,9 @@ Run them from the repository root, for example:
 python research/visual_bias/analysis_cross_family.py
 ```
 
-Derived JSONs are already included, so running the scripts is optional.
+The model-based scripts need `pandas` and `statsmodels`; install them with
+`python -m pip install -e ".[analysis]"`. Derived JSONs are already included, so
+running the scripts is optional.
 
 ---
 
