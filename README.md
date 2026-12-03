@@ -291,14 +291,15 @@ following the original dataset and checkpoint licenses.
 
 ## Citation
 
-Citation information will be updated after publication.
+
 
 ```bibtex
-@misc{visualjevoptionbias2026,
+@article{zhang2026visualjevoptionbias,
+  author = {Youzhi Zhang},
   title  = {Option Order and Labels in Jev-Style Visual Decisions:
             What Training-Free Debiasing Transfers from Text to Vision},
   year   = {2026},
-  note   = {arXiv}
+  journal   = {arXiv Preprint: https://arxiv.org/abs/2611.37999}
 }
 ```
 
